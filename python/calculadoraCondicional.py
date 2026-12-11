@@ -7,12 +7,45 @@ while True :
       print("¿qué operación deseas realizar ?")
       print("1.sumar")
       print("2.restar")
-      print ("3.salir")
-      print("-----------------------------------")
-
+      print ("3.multiplicacion")
+      print("4.division")
+      print("5.potencia")
+      print("6.radicacion")
+      print("------------------------------------")
       opción =input("elige una opción :")
 
       if opcion =="1":
       num1 = input("ingresa el primer número")      
       num1 = int(num1)
-      num2 = 
+      num2 = input("ingresa el segundo numero")
+      num2=int(num2)
+      print("el resultado de la suma es : ", num1+num2 )
+
+      elif opcion ==  "2":
+     num1 = input("el primer numero:  ")
+     num1 = int (num1)
+     num2 = input("ingresa el segundo numero : ")
+     num2 = int (num2)
+    print ("el resultado de la resta es :",num1-num2)
+
+      elif opcion == "3":
+     num1 = input("el primer numero: ")
+     num1 = int("num1")
+     num2 = input("el segundo numero:")
+     num2 = int("num2")
+    print("el resultado de la multiplicacion es :",num1*num2)
+
+    elif opcion == 4 
+    num1 = input("el primer numero:")
+    num1 = int ("num1")
+    num2 = input("el segundo numero :")
+    num2 = int("num2")
+    print("el resultado de la  division es : num1/num2")
+
+    elif opcion == 5 
+    num1 = input("el primer numero: ")
+    num1 = int("num1")
+    num2 = input ("el segundo numero :")
+    num2 = int("num2")
+    print("el resultado de la potencia es : num1**num2")
+
